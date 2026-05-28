@@ -7,7 +7,7 @@
 //   2. Paste this file into the DevTools console (or use the bookmarklet)
 //   3. Watch it dock in ~10–15 minutes. Call stopAutopilot() to abort.
 //
-// Repo:    https://github.com/<user>/spacex-docking-autopilot
+// Repo:    https://github.com/coreyhahn/spacex-docking-autopilot
 // License: MIT
 //
 // Not affiliated with SpaceX. The simulator and game assets are © SpaceX.

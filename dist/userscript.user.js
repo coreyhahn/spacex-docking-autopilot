@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         SpaceX ISS Docking Autopilot
-// @namespace    https://github.com/<user>/spacex-docking-autopilot
+// @namespace    https://github.com/coreyhahn/spacex-docking-autopilot
 // @version      1.0.0
 // @description  Autonomously docks Crew Dragon with the ISS in the SpaceX docking simulator
 // @author       Corey Hahn
