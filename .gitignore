@@ -1,0 +1,13 @@
+.DS_Store
+*.swp
+*.swo
+*~
+node_modules/
+dist/*.tmp
+
+# editor / IDE
+.vscode/
+.idea/
+
+# private notes from development
+docs/superpowers/
